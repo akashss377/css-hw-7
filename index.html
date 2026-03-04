@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        .blog-main {
+            width: 700px;
+            padding: 50px;
+            margin: auto;
+            margin-top: 150px;
+            border-radius: 16px;
+            box-shadow: 0px 0px 20px;
+            position: relative;
+        }
+
+        .title {
+            color: rgb(103, 102, 102);
+        }
+
+        .first::first-line {
+            font-weight: bold;
+        }
+
+        .first::first-letter {
+            color: red;
+            font-size: xx-large;
+        }
+
+        q {
+            position: relative;
+
+
+        }
+
+        blockquote {
+            position: relative;
+            background-color: antiquewhite;
+            padding: 22px;
+        }
+
+        blockquote::before {
+            content: "“";
+            color: red;
+            font-size: x-large;
+            position: absolute;
+            top: 13px;
+            left: 11px;
+        }
+
+        .sub-headings {
+            margin-top: 20px;
+        }
+
+        .sub-headings h4 {
+            display: inline-block;
+            margin-right: 20px;
+        }
+
+        .sub-headings h4 + h4{
+            color: rgb(180, 78, 35);
+        }
+
+        a:link{
+            position: absolute;
+            left: 350px;
+            color: green;
+            text-decoration: none;
+            
+        }
+        a:visited{
+            color: rgb(162, 32, 32);
+        }
+        a:hover{
+            color: blue;
+            text-decoration: underline;
+        }
+    </style>
+    <div class="blog-main">
+        <h1>The Power of Dreams</h1>
+        <p class="title">Arundhati Roy</p>
+        <p class="first">India is a land of diverse cultures, languages, and traditions that have evolved over thousands
+            of years. From ancient civilizations to modern innovation, the spirit of resilience and creativity continues
+            to inspire generations. Indian literature beautifully captures these journeys of struggle, hope, and
+            transformation. Through powerful storytelling, writers reflect the realities of society while also imagining
+            better futures.</p>
+        <blockquote>You have to dream before your dreams can come true</blockquote>
+        <div class="sub-headings">
+            <h4>Indian Literature</h4>
+            <h4>Modern Indian Writers</h4>
+        </div>
+        <a href="">click here</a>
+</body>
+
+</html>
